@@ -3,7 +3,7 @@ import "./App.css"; // Ensure styles load
 import axios from "axios";
 import { Loader2, BrainCircuit, ArrowRight, CheckCircle2, XCircle, ChevronRight, Target, Activity } from "lucide-react";
 
-const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+const BACKEND_URL = process.env.REACT_APP_BACKEND_URL || "http://localhost:8000";
 const API = `${BACKEND_URL}/api`;
 
 const Home = () => {
